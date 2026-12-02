@@ -4,7 +4,7 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 956059,empenhado,5150989.15,,,0.0,5150989.15,custeio primeiro,False,0.0,0.0,0
 956059,falta,3331031.15,,,1740848.84,5071879.99,custeio primeiro,False,0.0,0.0,0
 956059,repassado,5150989.15,,,0.0,5150989.15,custeio primeiro,False,0.0,0.0,0
-956059,a_repassar,0.0,,,0.0,0.0,custeio primeiro,False,0.0,0.0,0
+956059,a_repassar,0.0,,,0.0,-0.0,custeio primeiro,False,0.0,0.0,0
 956059,contrapartida,0.0,513131.86,0.0,513131.86,513131.86,custeio primeiro,False,0.0,0.0,0
 956059,contrapartida_depositada,,,,,513131.86,custeio primeiro,False,0.0,0.0,0
 956059,rendimentos,0.0,0.0,0.0,0.0,0.0,custeio primeiro,False,0.0,0.0,0
@@ -44,15 +44,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 827965,contrapartida,0.0,406295.72,0.0,406295.72,406295.72,custeio primeiro,True,0.0,0.0,0
 827965,contrapartida_depositada,,,,,744734.99,custeio primeiro,True,0.0,0.0,0
 827965,rendimentos,1920498.46,1915462.71,128250.72,2043713.43,3964211.89,custeio primeiro,True,0.0,0.0,0
-941602,global,22347933.63,9249986.83,627781.26,9877768.09,32225701.72,custeio primeiro,True,-0.0,0.0,0
-941602,mds,21685431.49,8902072.28,538424.69,9440496.97,31125928.46,custeio primeiro,True,-0.0,0.0,0
-941602,empenhado,20653988.57,,,9339093.49,29993082.06,custeio primeiro,True,-0.0,0.0,0
-941602,falta,1031442.92,,,101403.48,1132846.4,custeio primeiro,True,-0.0,0.0,0
-941602,repassado,20653988.57,,,9339093.49,29993082.06,custeio primeiro,True,-0.0,0.0,0
-941602,a_repassar,0.0,,,0.0,0.0,custeio primeiro,True,-0.0,0.0,0
-941602,contrapartida,0.0,347914.55,0.0,347914.55,347914.55,custeio primeiro,True,-0.0,0.0,0
-941602,contrapartida_depositada,,,,,526350.12,custeio primeiro,True,-0.0,0.0,0
-941602,rendimentos,662502.14,0.0,89356.57,89356.57,751858.71,custeio primeiro,True,-0.0,0.0,0
+941602,global,21486230.73,9035485.58,571139.01,9606624.59,31092855.32,deduzida,True,-0.0,0.0,0
+941602,mds,20653988.57,8857311.05,481782.44,9339093.49,29993082.06,deduzida,True,-0.0,0.0,0
+941602,empenhado,20653988.57,,,9339093.49,29993082.06,deduzida,True,-0.0,0.0,0
+941602,falta,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
+941602,repassado,20653988.57,,,9339093.49,29993082.06,deduzida,True,-0.0,0.0,0
+941602,a_repassar,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
+941602,contrapartida,169740.02,178174.53,0.0,178174.53,347914.55,deduzida,True,-0.0,0.0,0
+941602,contrapartida_depositada,,,,,526350.12,deduzida,True,-0.0,0.0,0
+941602,rendimentos,662502.14,0.0,89356.57,89356.57,751858.71,deduzida,True,-0.0,0.0,0
 857171,global,54397242.68,16041419.9,2705332.87,18746752.77,73143995.45,deduzida,True,0.0,-0.0,0
 857171,mds,50150774.4,13613273.31,2412473.46,16025746.77,66176521.17,deduzida,True,0.0,-0.0,0
 857171,empenhado,50150774.4,,,16025746.77,66176521.17,deduzida,True,0.0,-0.0,0
@@ -80,24 +80,24 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 956085,contrapartida,582363.91,6416952.95,0.0,6416952.95,6999316.86,custeio primeiro,True,0.0,0.0,0
 956085,contrapartida_depositada,,,,,5999316.86,custeio primeiro,True,0.0,0.0,0
 956085,rendimentos,2172967.02,566796.71,144365.76,711162.47,2884129.49,custeio primeiro,True,0.0,0.0,0
-956067,global,39317336.82,11495599.1,974885.14,12470484.24,51787821.06,custeio primeiro,True,0.0,0.0,0
-956067,mds,38109633.94,8601760.74,884822.43,9486583.17,47596217.11,custeio primeiro,True,0.0,0.0,0
-956067,empenhado,27697162.84,,,6000000.0,33697162.84,custeio primeiro,True,0.0,0.0,0
-956067,falta,10412471.1,,,3486583.17,13899054.27,custeio primeiro,True,0.0,0.0,0
-956067,repassado,27697162.84,,,6000000.0,33697162.84,custeio primeiro,True,0.0,0.0,0
-956067,a_repassar,0.0,,,0.0,0.0,custeio primeiro,True,0.0,0.0,0
-956067,contrapartida,0.0,2391275.33,0.0,2391275.33,2391275.33,custeio primeiro,True,0.0,0.0,0
-956067,contrapartida_depositada,,,,,2391275.33,custeio primeiro,True,0.0,0.0,0
-956067,rendimentos,1207702.88,502563.03,90062.71,592625.74,1800328.62,custeio primeiro,True,0.0,0.0,0
-956076,global,17662797.15,4656699.91,1174700.38,5831400.29,23494197.44,custeio primeiro,True,0.0,0.0,0
-956076,mds,17662797.15,3526733.36,1174700.38,4701433.74,22364230.89,custeio primeiro,True,0.0,0.0,0
-956076,empenhado,9618211.54,,,1500000.0,11118211.54,custeio primeiro,True,0.0,0.0,0
-956076,falta,8044585.61,,,3201433.74,11246019.35,custeio primeiro,True,0.0,0.0,0
-956076,repassado,9618211.54,,,1500000.0,11118211.54,custeio primeiro,True,0.0,0.0,0
-956076,a_repassar,0.0,,,0.0,0.0,custeio primeiro,True,0.0,0.0,0
-956076,contrapartida,0.0,1129966.55,0.0,1129966.55,1129966.55,custeio primeiro,True,0.0,0.0,0
-956076,contrapartida_depositada,,,,,1129966.55,custeio primeiro,True,0.0,0.0,0
-956076,rendimentos,0.0,0.0,0.0,0.0,0.0,custeio primeiro,True,0.0,0.0,0
+956067,global,39317336.82,11495599.1,974885.14,12470484.24,51787821.06,deduzida,True,0.0,0.0,2
+956067,mds,36256910.61,10454484.07,884822.43,11339306.5,47596217.11,deduzida,True,0.0,0.0,2
+956067,empenhado,36256910.61,,,11339306.5,47596217.11,deduzida,True,0.0,0.0,2
+956067,falta,0.0,,,0.0,0.0,deduzida,True,0.0,0.0,2
+956067,repassado,27697162.84,,,6000000.0,33697162.84,deduzida,True,0.0,0.0,2
+956067,a_repassar,8559747.77,,,5339306.5,13899054.27,deduzida,True,0.0,0.0,2
+956067,contrapartida,1852723.33,538552.0,0.0,538552.0,2391275.33,deduzida,True,0.0,0.0,2
+956067,contrapartida_depositada,,,,,2391275.33,deduzida,True,0.0,0.0,2
+956067,rendimentos,1207702.88,502563.03,90062.71,592625.74,1800328.62,deduzida,True,0.0,0.0,2
+956076,global,17662797.15,4656699.91,1174700.38,5831400.29,23494197.44,custeio primeiro,True,0.0,0.0,1
+956076,mds,17662797.15,3526733.36,1174700.38,4701433.74,22364230.89,custeio primeiro,True,0.0,0.0,1
+956076,empenhado,9618211.54,,,4359019.3,13977230.84,custeio primeiro,True,0.0,0.0,1
+956076,falta,8044585.61,,,342414.44,8387000.05,custeio primeiro,True,0.0,0.0,1
+956076,repassado,9618211.54,,,1500000.0,11118211.54,custeio primeiro,True,0.0,0.0,1
+956076,a_repassar,0.0,,,2859019.3,2859019.3,custeio primeiro,True,0.0,0.0,1
+956076,contrapartida,0.0,1129966.55,0.0,1129966.55,1129966.55,custeio primeiro,True,0.0,0.0,1
+956076,contrapartida_depositada,,,,,1129966.55,custeio primeiro,True,0.0,0.0,1
+956076,rendimentos,0.0,0.0,0.0,0.0,0.0,custeio primeiro,True,0.0,0.0,1
 956098,global,71642784.43,25678203.97,1769468.47,27447672.44,99090456.87,custeio primeiro,True,-0.0,0.0,0
 956098,mds,70594234.2,18004246.04,1769468.47,19773714.51,90367948.71,custeio primeiro,True,-0.0,0.0,0
 956098,empenhado,34186978.28,,,10996996.07,45183974.35,custeio primeiro,True,-0.0,0.0,0
@@ -107,15 +107,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 956098,contrapartida,0.0,3999785.45,0.0,3999785.45,3999785.45,custeio primeiro,True,-0.0,0.0,0
 956098,contrapartida_depositada,,,,,3999851.0,custeio primeiro,True,-0.0,0.0,0
 956098,rendimentos,1048550.23,3674172.48,0.0,3674172.48,4722722.71,custeio primeiro,True,-0.0,0.0,0
-945514,global,83445749.36,31457732.71,5266514.91,36724247.62,120169996.98,sem,True,-0.0,0.0,0
-945514,mds,82673190.2,30560294.89,5266514.91,35826809.8,118500000.0,sem,True,-0.0,0.0,0
-945514,empenhado,82760286.46,,,27274319.54,110034606.0,sem,True,-0.0,0.0,0
-945514,falta,-87096.26,,,8552490.26,8465394.0,sem,True,-0.0,0.0,0
-945514,repassado,82760286.46,,,27274319.54,110034606.0,sem,True,-0.0,0.0,0
-945514,a_repassar,0.0,,,0.0,0.0,sem,True,-0.0,0.0,0
-945514,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,-0.0,0.0,0
-945514,contrapartida_depositada,,,,,0.0,sem,True,-0.0,0.0,0
-945514,rendimentos,772559.16,897437.82,0.0,897437.82,1669996.98,sem,True,-0.0,0.0,0
+945514,global,83532845.62,31370636.45,5266514.91,36637151.36,120169996.98,sem,True,-0.0,-0.0,0
+945514,mds,82760286.46,30473198.63,5266514.91,35739713.54,118500000.0,sem,True,-0.0,-0.0,0
+945514,empenhado,82760286.46,,,27274319.54,110034606.0,sem,True,-0.0,-0.0,0
+945514,falta,-0.0,,,8465394.0,8465394.0,sem,True,-0.0,-0.0,0
+945514,repassado,82760286.46,,,27274319.54,110034606.0,sem,True,-0.0,-0.0,0
+945514,a_repassar,0.0,,,0.0,0.0,sem,True,-0.0,-0.0,0
+945514,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,-0.0,-0.0,0
+945514,contrapartida_depositada,,,,,0.0,sem,True,-0.0,-0.0,0
+945514,rendimentos,772559.16,897437.82,0.0,897437.82,1669996.98,sem,True,-0.0,-0.0,0
 919047,global,13886357.66,3490765.76,368499.93,3859265.69,17745623.35,deduzida,True,0.0,0.0,0
 919047,mds,11688500.0,2928000.07,368499.93,3296500.0,14985000.0,deduzida,True,0.0,0.0,0
 919047,empenhado,11688500.0,,,3296500.0,14985000.0,deduzida,True,0.0,0.0,0
@@ -134,15 +134,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 956084,contrapartida,0.0,465512.0,0.0,465512.0,465512.0,custeio primeiro,True,0.0,0.0,0
 956084,contrapartida_depositada,,,,,232756.0,custeio primeiro,True,0.0,0.0,0
 956084,rendimentos,502693.09,131302.08,28605.0,159907.08,662600.17,custeio primeiro,True,0.0,0.0,0
-973859,global,525554408.83,195212647.53,29232812.47,224445460.0,749999868.83,sem,True,0.0,0.0,0
-973859,mds,525554408.83,195212647.53,29232812.47,224445460.0,749999868.83,sem,True,0.0,0.0,0
-973859,empenhado,416431596.75,,,168591548.46,585023145.21,sem,True,0.0,0.0,0
-973859,falta,109122812.08,,,55853911.54,164976723.62,sem,True,0.0,0.0,0
-973859,repassado,415351596.75,,,168591548.46,583943145.21,sem,True,0.0,0.0,0
-973859,a_repassar,1080000.0,,,0.0,1080000.0,sem,True,0.0,0.0,0
-973859,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,0
-973859,contrapartida_depositada,,,,,0.0,sem,True,0.0,0.0,0
-973859,rendimentos,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,0
+973859,global,525554408.83,195212647.53,29232812.47,224445460.0,749999868.83,sem,True,0.0,0.0,3
+973859,mds,525554408.83,195212647.53,29232812.47,224445460.0,749999868.83,sem,True,0.0,0.0,3
+973859,empenhado,469833827.51,,,174862518.35,644696345.86,sem,True,0.0,0.0,3
+973859,falta,55720581.32,,,49582941.65,105303522.97,sem,True,0.0,0.0,3
+973859,repassado,415351596.75,,,168591548.46,583943145.21,sem,True,0.0,0.0,3
+973859,a_repassar,54482230.76,,,6270969.89,60753200.65,sem,True,0.0,0.0,3
+973859,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,3
+973859,contrapartida_depositada,,,,,0.0,sem,True,0.0,0.0,3
+973859,rendimentos,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,3
 996485,global,300000.0,100000.0,0.0,100000.0,400000.0,sem,False,0.0,0.0,0
 996485,mds,300000.0,100000.0,0.0,100000.0,400000.0,sem,False,0.0,0.0,0
 996485,empenhado,300000.0,,,100000.0,400000.0,sem,False,0.0,0.0,0
@@ -323,15 +323,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 918994,contrapartida,0.0,15000.0,0.0,15000.0,15000.0,custeio primeiro,True,0.0,-0.0,0
 918994,contrapartida_depositada,,,,,15000.0,custeio primeiro,True,0.0,-0.0,0
 918994,rendimentos,0.0,0.0,0.0,0.0,0.0,custeio primeiro,True,0.0,-0.0,0
-862649,global,13146434.56,4843607.46,1103312.66,5946920.12,19093354.68,sem,True,0.0,0.0,0
-862649,mds,13146434.56,4554460.78,1049104.66,5603565.44,18750000.0,sem,True,0.0,0.0,0
-862649,empenhado,13146434.56,,,5603565.44,18750000.0,sem,True,0.0,0.0,0
-862649,falta,-0.0,,,0.0,-0.0,sem,True,0.0,0.0,0
-862649,repassado,13146434.56,,,5603565.44,18750000.0,sem,True,0.0,0.0,0
-862649,a_repassar,0.0,,,0.0,0.0,sem,True,0.0,0.0,0
-862649,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,0
-862649,contrapartida_depositada,,,,,0.0,sem,True,0.0,0.0,0
-862649,rendimentos,0.0,289146.68,54208.0,343354.68,343354.68,sem,True,0.0,0.0,0
+862649,global,13146434.56,4843607.46,1103312.66,5946920.12,19093354.68,sem,True,-0.0,0.0,0
+862649,mds,13146434.56,4554460.78,1049104.66,5603565.44,18750000.0,sem,True,-0.0,0.0,0
+862649,empenhado,13146434.56,,,5603565.44,18750000.0,sem,True,-0.0,0.0,0
+862649,falta,-0.0,,,0.0,-0.0,sem,True,-0.0,0.0,0
+862649,repassado,13146434.56,,,5603565.44,18750000.0,sem,True,-0.0,0.0,0
+862649,a_repassar,0.0,,,0.0,0.0,sem,True,-0.0,0.0,0
+862649,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,-0.0,0.0,0
+862649,contrapartida_depositada,,,,,0.0,sem,True,-0.0,0.0,0
+862649,rendimentos,0.0,289146.68,54208.0,343354.68,343354.68,sem,True,-0.0,0.0,0
 895504,global,13256470.8,4988820.92,1166920.92,6155741.84,19412212.64,sem,True,0.0,0.0,0
 895504,mds,13256470.8,4599820.92,1044793.92,5644614.84,18901085.64,sem,True,0.0,0.0,0
 895504,empenhado,13256470.8,,,1745467.34,15001938.14,sem,True,0.0,0.0,0
@@ -341,15 +341,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 895504,contrapartida,0.0,0.0,0.0,0.0,0.0,sem,True,0.0,0.0,0
 895504,contrapartida_depositada,,,,,9264096.12,sem,True,0.0,0.0,0
 895504,rendimentos,0.0,389000.0,122127.0,511127.0,511127.0,sem,True,0.0,0.0,0
-757754,global,166274082.51,21993529.44,741131.82,22734661.26,189008743.77,deduzida,True,44995787.1,-0.0,0
-757754,mds,140192242.0,0.0,-0.0,-0.0,140192242.0,deduzida,True,44995787.1,-0.0,0
-757754,empenhado,140192242.0,,,0.0,140192242.0,deduzida,True,44995787.1,-0.0,0
-757754,falta,0.0,,,-0.0,-0.0,deduzida,True,44995787.1,-0.0,0
-757754,repassado,95196454.9,,,0.0,140192242.0,deduzida,True,44995787.1,-0.0,0
-757754,a_repassar,44995787.1,,,0.0,0.0,deduzida,True,44995787.1,-0.0,0
-757754,contrapartida,6068443.54,18774528.36,93248.64,18867777.0,24936220.54,deduzida,True,44995787.1,-0.0,0
-757754,contrapartida_depositada,,,,,24936220.54,deduzida,True,44995787.1,-0.0,0
-757754,rendimentos,20013396.97,3219001.08,647883.18,3866884.26,23880281.23,deduzida,True,44995787.1,-0.0,0
+757754,global,166274082.51,21993529.44,741131.82,22734661.26,189008743.77,deduzida,True,44995787.1,0.0,0
+757754,mds,140192242.0,0.0,-0.0,-0.0,140192242.0,deduzida,True,44995787.1,0.0,0
+757754,empenhado,140192242.0,,,0.0,140192242.0,deduzida,True,44995787.1,0.0,0
+757754,falta,0.0,,,-0.0,-0.0,deduzida,True,44995787.1,0.0,0
+757754,repassado,95196454.9,,,0.0,140192242.0,deduzida,True,44995787.1,0.0,0
+757754,a_repassar,44995787.1,,,0.0,0.0,deduzida,True,44995787.1,0.0,0
+757754,contrapartida,6068443.54,18774528.36,93248.64,18867777.0,24936220.54,deduzida,True,44995787.1,0.0,0
+757754,contrapartida_depositada,,,,,24936220.54,deduzida,True,44995787.1,0.0,0
+757754,rendimentos,20013396.97,3219001.08,647883.18,3866884.26,23880281.23,deduzida,True,44995787.1,0.0,0
 918909,global,10666666.68,3620819.12,712514.2,4333333.32,15000000.0,custeio primeiro,True,-0.0,0.0,0
 918909,mds,10666666.68,3605819.12,712514.2,4318333.32,14985000.0,custeio primeiro,True,-0.0,0.0,0
 918909,empenhado,9059548.62,,,3633237.73,12692786.35,custeio primeiro,True,-0.0,0.0,0
@@ -364,7 +364,7 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 775967,empenhado,25014514.74,,,8539380.03,33553894.77,deduzida,False,0.0,0.0,0
 775967,falta,0.0,,,0.0,0.0,deduzida,False,0.0,0.0,0
 775967,repassado,25014514.74,,,8539380.03,33553894.77,deduzida,False,0.0,0.0,0
-775967,a_repassar,0.0,,,0.0,-0.0,deduzida,False,0.0,0.0,0
+775967,a_repassar,0.0,,,0.0,0.0,deduzida,False,0.0,0.0,0
 775967,contrapartida,338928.23,0.0,0.0,0.0,338928.23,deduzida,False,0.0,0.0,0
 775967,contrapartida_depositada,,,,,6589163.24,deduzida,False,0.0,0.0,0
 775967,rendimentos,3068203.82,0.0,0.0,0.0,3068203.82,deduzida,False,0.0,0.0,0
@@ -395,15 +395,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 733049,contrapartida,8937221.55,2050552.07,0.0,2050552.07,10987773.62,deduzida,True,0.0,-0.0,0
 733049,contrapartida_depositada,,,,,0.0,deduzida,True,0.0,-0.0,0
 733049,rendimentos,14613785.17,8327890.46,0.0,8327890.46,22941675.63,deduzida,True,0.0,-0.0,0
-764558,global,47281438.74,13668610.91,795638.24,14464249.15,61745687.89,deduzida,True,-0.0,0.0,0
-764558,mds,40532633.28,5612344.57,355022.15,5967366.72,46500000.0,deduzida,True,-0.0,0.0,0
-764558,empenhado,40532633.28,,,5967366.72,46500000.0,deduzida,True,-0.0,0.0,0
-764558,falta,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
-764558,repassado,40532633.28,,,5967366.72,46500000.0,deduzida,True,-0.0,0.0,0
-764558,a_repassar,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
-764558,contrapartida,0.0,5963790.56,0.0,5963790.56,5963790.56,deduzida,True,-0.0,0.0,0
-764558,contrapartida_depositada,,,,,5963790.56,deduzida,True,-0.0,0.0,0
-764558,rendimentos,6748805.46,2092475.78,440616.09,2533091.87,9281897.33,deduzida,True,-0.0,0.0,0
+764558,global,47281438.74,13668610.91,795638.24,14464249.15,61745687.89,deduzida,True,-0.0,-0.0,0
+764558,mds,40532633.28,5612344.57,355022.15,5967366.72,46500000.0,deduzida,True,-0.0,-0.0,0
+764558,empenhado,40532633.28,,,5967366.72,46500000.0,deduzida,True,-0.0,-0.0,0
+764558,falta,0.0,,,0.0,0.0,deduzida,True,-0.0,-0.0,0
+764558,repassado,40532633.28,,,5967366.72,46500000.0,deduzida,True,-0.0,-0.0,0
+764558,a_repassar,0.0,,,0.0,0.0,deduzida,True,-0.0,-0.0,0
+764558,contrapartida,0.0,5963790.56,0.0,5963790.56,5963790.56,deduzida,True,-0.0,-0.0,0
+764558,contrapartida_depositada,,,,,5963790.56,deduzida,True,-0.0,-0.0,0
+764558,rendimentos,6748805.46,2092475.78,440616.09,2533091.87,9281897.33,deduzida,True,-0.0,-0.0,0
 769792,global,29225348.54,7627454.03,0.0,7627454.03,36852802.57,deduzida,False,0.0,0.0,0
 769792,mds,22063456.01,4882981.89,0.0,4882981.89,26946437.9,deduzida,False,0.0,0.0,0
 769792,empenhado,22063456.01,,,4882981.89,26946437.9,deduzida,False,0.0,0.0,0
@@ -416,7 +416,7 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 794256,global,27356922.44,12909850.39,294174.15,13204024.54,40560946.98,deduzida,True,-0.0,0.0,0
 794256,mds,27356922.44,11537498.49,294174.15,11831672.64,39188595.08,deduzida,True,-0.0,0.0,0
 794256,empenhado,27356922.44,,,11831672.64,39188595.08,deduzida,True,-0.0,0.0,0
-794256,falta,-0.0,,,0.0,-0.0,deduzida,True,-0.0,0.0,0
+794256,falta,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
 794256,repassado,27356922.44,,,11831672.64,39188595.08,deduzida,True,-0.0,0.0,0
 794256,a_repassar,0.0,,,0.0,0.0,deduzida,True,-0.0,0.0,0
 794256,contrapartida,0.0,397000.0,0.0,397000.0,397000.0,deduzida,True,-0.0,0.0,0
@@ -539,15 +539,15 @@ nr,linha,investimento,servico,tributo,custeio,total,regra,iss,sem_nota,dif_plano
 733189,contrapartida,5157105.0,3535150.0,0.0,3535150.0,8692255.0,deduzida,False,-0.0,0.0,0
 733189,contrapartida_depositada,,,,,2688130.0,deduzida,False,-0.0,0.0,0
 733189,rendimentos,0.0,0.0,0.0,0.0,0.0,deduzida,False,-0.0,0.0,0
-756028,global,19645247.0,2689193.75,0.0,2689193.75,22334440.75,deduzida,False,0.0,0.0,0
-756028,mds,19362795.13,2142260.0,0.0,2142260.0,21505055.13,deduzida,False,0.0,0.0,0
-756028,empenhado,19362795.13,,,2142260.0,21505055.13,deduzida,False,0.0,0.0,0
-756028,falta,0.0,,,0.0,0.0,deduzida,False,0.0,0.0,0
-756028,repassado,19362795.13,,,2142260.0,21505055.13,deduzida,False,0.0,0.0,0
-756028,a_repassar,0.0,,,0.0,0.0,deduzida,False,0.0,0.0,0
-756028,contrapartida,282451.87,164480.0,0.0,164480.0,446931.87,deduzida,False,0.0,0.0,0
-756028,contrapartida_depositada,,,,,446931.87,deduzida,False,0.0,0.0,0
-756028,rendimentos,0.0,382453.75,0.0,382453.75,382453.75,deduzida,False,0.0,0.0,0
+756028,global,19645247.0,2689193.75,0.0,2689193.75,22334440.75,deduzida,False,-0.0,0.0,0
+756028,mds,19362795.13,2142260.0,0.0,2142260.0,21505055.13,deduzida,False,-0.0,0.0,0
+756028,empenhado,19362795.13,,,2142260.0,21505055.13,deduzida,False,-0.0,0.0,0
+756028,falta,0.0,,,0.0,0.0,deduzida,False,-0.0,0.0,0
+756028,repassado,19362795.13,,,2142260.0,21505055.13,deduzida,False,-0.0,0.0,0
+756028,a_repassar,0.0,,,0.0,0.0,deduzida,False,-0.0,0.0,0
+756028,contrapartida,282451.87,164480.0,0.0,164480.0,446931.87,deduzida,False,-0.0,0.0,0
+756028,contrapartida_depositada,,,,,446931.87,deduzida,False,-0.0,0.0,0
+756028,rendimentos,0.0,382453.75,0.0,382453.75,382453.75,deduzida,False,-0.0,0.0,0
 759540,global,14588000.62,804404.72,60375.7,864780.42,15452781.04,custeio primeiro,True,0.0,0.0,0
 759540,mds,14588000.62,377740.0,0.0,377740.0,14965740.62,custeio primeiro,True,0.0,0.0,0
 759540,empenhado,7294000.31,,,0.0,7294000.31,custeio primeiro,True,0.0,0.0,0
