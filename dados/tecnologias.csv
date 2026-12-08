@@ -18,7 +18,6 @@ id,nr,meta,uf,tecnologia,modelo,modelo_nome,quantidade,valor,etapas,qtd_meta,som
 1945450-CE-Cisterna de enxurrada-3,733049,16,CE,Cisterna de enxurrada,3,Cisterna Enxurrada,7673.0,80239288.55999999,4,7673.0,7673.0,,
 2428708-CE-Cisterna de enxurrada-3,733049,17,CE,Cisterna de enxurrada,3,Cisterna Enxurrada,355.0,4180022.05,1,355.0,355.0,,
 2432833-CE-Sistema de tratamento e reuso-11,733049,19,CE,Sistema de tratamento e reuso,11,Sist. Tratamento e Reuso,100.0,715800.0,1,100.0,100.0,,
-408175-BA-Cisterna de 16 mil litros-,733189,1,BA,Cisterna de 16 mil litros,,,45150.0,67479675.0,1,45150.0,45150.0,,Cosntrução de Cisternas
 501652-AL-Cisterna de 16 mil litros-1,739529,1,AL,Cisterna de 16 mil litros,1,Cisterna 16 mil L,210.0,269992.8,1,210.0,210.0,,
 652333-AL-Cisterna de 16 mil litros-1,753587,1,AL,Cisterna de 16 mil litros,1,Cisterna 16 mil L,135.0,199999.8,1,135.0,135.0,,
 815644-BA-Cisterna de 16 mil litros-,756028,1,BA,Cisterna de 16 mil litros,,,11000.0,19645247.0,1,11000.0,11000.0,,Construção de Cisternas de 16 mil litros
@@ -215,9 +214,6 @@ id,nr,meta,uf,tecnologia,modelo,modelo_nome,quantidade,valor,etapas,qtd_meta,som
 3523286-PB-Cisterna de 16 mil litros-,896886,8,PB,Cisterna de 16 mil litros,,,73.0,486731.88,2,86.0,91.0,diferenca,1.1.2.10 Serv.Prest. PJ Cisterna 16.000L-PB | 1.1.2.9 Mats.Const.Cisterna 16.000L-PB
 3523286-PE-Cisterna de 16 mil litros-,896886,8,PE,Cisterna de 16 mil litros,,,13.0,89688.52,2,86.0,91.0,diferenca,1.1.3.11-ISS- Cist 16.000L-PE-EDITAL | 1.1.3.9-Serviço de Implementação Cisterna 16.000 L-PE
 3523286-PE-Cisterna escolar-6,896886,8,PE,Cisterna escolar,6,Cisterna Escolar 52 mil L,5.0,63260.2,1,86.0,91.0,diferenca,
-2766083-BA-Cisterna de 16 mil litros-1,901956,1,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,106.0,519772.06,3,106.0,106.0,,
-2998395-BA-Cisterna de 16 mil litros-1,901956,2,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,103.0,505061.53,3,103.0,103.0,,
-3115343-BA-Cisterna de 16 mil litros-1,901956,3,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,248.0,1548070.56,1,248.0,248.0,,
 2776240-PI-Cisterna de 16 mil litros-1,902159,1,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,101.0,451521.51,3,101.0,101.0,,
 2920832-PI-Cisterna de 16 mil litros-1,902159,2,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,3.0,13410.59,1,3.0,3.0,,
 3419453-PI-Cisterna de 16 mil litros-1,902159,3,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,22.0,98352.16,1,22.0,22.0,,
@@ -391,8 +387,8 @@ id,nr,meta,uf,tecnologia,modelo,modelo_nome,quantidade,valor,etapas,qtd_meta,som
 3582327-AM-Tecnologia não identificada-,945514,5,AM,Tecnologia não identificada,,,104.0,1240486.98,3,104.0,105.0,meta,Implementação de 2 tecnologias sociais experimentais de acesso á água. | Monitoramento da implementação de TSs Experimentais | Implementação de tecnologias sociais de acesso àágua - Amazonas
 3365958-SE-Cisterna de 16 mil litros-1,956059,1,SE,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1635.0,10736001.0,2,1635.0,1635.0,,
 3365786-PI-Cisterna de 16 mil litros-1,956067,1,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,5167.0,36502046.400000006,2,5167.0,5167.0,,
-3368851-PI-Cisterna calçadão-21,956067,2,PI,Cisterna calçadão,21,Cisterna Calçadão com SAFISP,303.0,8568573.1,1,303.0,303.0,,
-3778805-PI-Cisterna de 16 mil litros-1,956067,3,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,611.0,4916872.94,1,611.0,611.0,,
+3368851-PI-Cisterna calçadão-21,956067,2,PI,Cisterna calçadão,21,Cisterna Calçadão com SAFISP,303.0,8570233.33,1,303.0,303.0,,
+3778805-PI-Cisterna de 16 mil litros-1,956067,3,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,611.0,4915212.71,1,611.0,611.0,,
 3856724-PI-Cisterna calçadão-21,956067,4,PI,Cisterna calçadão,21,Cisterna Calçadão com SAFISP,35.0,1230188.05,1,106.0,106.0,,
 3856724-PI-Cisterna de 16 mil litros-1,956067,4,PI,Cisterna de 16 mil litros,1,Cisterna 16 mil L,71.0,570140.57,1,106.0,106.0,,
 3373822-RN-Cisterna de 16 mil litros-1,956071,1,RN,Cisterna de 16 mil litros,1,Cisterna 16 mil L,2694.0,17757842.42,2,2704.0,2704.0,,

@@ -52,13 +52,6 @@ id,nr,meta,tipo,especificacao,inicio,fim,quantidade,unidade,valor
 2428708,733049,17,Normal,Implementação de 355 Cisternas de Enxurrada,2018-05-21,2021-03-31,355.0,UN,4180022.05
 2428709,733049,18,Normal,Encontro Estadual,2018-05-21,2021-03-31,1.0,UN,5570.01
 2432833,733049,19,Rendimentos,Implementar 100 sistemas de tratamento e reuso de água cinza domiciliar,2018-05-21,2021-03-31,100.0,UN,715800.0
-408175,733189,1,Normal,Construção de Cisternas Consumo Humano 16m3,2010-06-24,2012-12-31,45150.0,UN,67479675.0
-408180,733189,2,Normal,Capacitação de Agentes Comunitários de Saúde,2010-06-24,2012-12-01,1.96,UN,733880.0
-408183,733189,3,Normal,Capacitação de Pedreiros,2010-06-24,2012-12-01,109.0,UN,423870.0
-408186,733189,4,Normal,Capacitação de Beneficiários,2010-06-24,2012-12-01,1505.0,UN,3189250.0
-408189,733189,5,Normal,Comunicação,2010-06-24,2012-12-31,1.0,UN,191628.0
-1238296,733189,6,Normal,Assistencia Tecnica,2011-11-01,2013-05-30,33400.0,UN,10653250.96
-1238504,733189,7,Normal,Melhorias da área de captação,2011-01-01,2013-05-31,33400.0,UN,1455570.0
 501652,739529,1,Normal,CONSTRUÇÃO DE CISTERNAS DE PLACAS.,2010-12-29,2011-11-30,210.0,UN,269992.8
 501665,739529,2,Normal,CAPACITAÇÃO DE PEDREIROS.,2010-12-29,2011-04-30,2.0,UN,1820.0
 501678,739529,3,Normal,CAPACITAÇÃO DE BENEFICIÁRIOS EM GERENCIAMENTO DOS RECURSOS HÍDRICOS.,2010-12-29,2011-07-30,7.0,UN,9100.0
@@ -341,9 +334,6 @@ id,nr,meta,tipo,especificacao,inicio,fim,quantidade,unidade,valor
 3400007,896886,6,Rendimentos,Serviço para Implementação de Tecnologias Sociais - Termo Aditivo nº 2,2024-05-21,2025-08-31,51.0,UN,297271.65
 3522267,896886,7,Normal,Serviço para Implementação de Tecnologias Sociais (Parte 1 - Remanejamentos),2025-03-01,2026-05-31,111.0,UN,799868.47
 3523286,896886,8,Rendimentos,Serviço para Implementação de Tecnologias Sociais (Parte 2 - Rendimentos),2025-03-01,2025-08-31,86.0,UN,639680.6
-2766083,901956,1,Normal,Implementação de cisterna de placas de 16 mil litros,2020-12-31,2024-12-31,106.0,UN,519772.06
-2998395,901956,2,Normal,Implementação de cisterna de placas de 16 mil litros - Termo Aditivo nº 1,2021-12-01,2024-12-31,103.0,UN,505061.53
-3115343,901956,3,Normal,Implementação de cisterna de placas de 16 mil litros - Termo Aditivo nº 2 e nº 4,2022-09-30,2025-09-30,248.0,UN,1548070.56
 2776240,902159,1,Normal,Implementação de Tecnologia Social de Acesso à Água - Cisterna de Placa de 16 mil litros (modelo da Tecnologia Social nº 1),2020-11-18,2024-08-08,101.0,UN,451521.51
 2920832,902159,2,Normal,Implementação de cisternas de placas de 16 mil litros (IN nº 02/2021),2020-11-18,2024-08-08,3.0,UN,13410.59
 3419453,902159,3,Rendimentos,implementação de cisternas de placas de 16 mil litros (IN nº 02/2021) - complemento,2020-11-18,2024-08-08,22.0,UN,98352.16
@@ -413,8 +403,8 @@ id,nr,meta,tipo,especificacao,inicio,fim,quantidade,unidade,valor
 3592880,945514,6,Rendimentos,"GESTÃO OPERACIONAL, MONITORAMENTO E COMUNICAÇÃO DO PROJETO - SEMINÁRIO",2025-07-10,2025-08-30,1.0,UN,429510.0
 3365958,956059,1,Normal,Implementação de cisternas de placas de 16 mil litros (IN nº 51/2024),2024-05-22,2028-05-22,1635.0,UN,10736001.0
 3365786,956067,1,Normal,Implementação de cisternas de placas de 16 mil litros,2024-05-22,2027-11-22,5167.0,UN,36502046.4
-3368851,956067,2,Normal,Implementação de cisternas calçadão com SAFISP (IN nº 52/2024),2024-05-22,2027-11-22,303.0,UN,8568573.1
-3778805,956067,3,Normal,Implementação de tecnologias sociais de acesso à água - 3ª Etapa (Parte 1),2024-05-22,2027-11-22,611.0,UN,4916872.94
+3368851,956067,2,Normal,Implementação de cisternas calçadão com SAFISP (IN nº 52/2024),2024-05-22,2027-11-22,303.0,UN,8570233.33
+3778805,956067,3,Normal,Implementação de tecnologias sociais de acesso à água - 3ª Etapa (Parte 1),2024-05-22,2027-11-22,611.0,UN,4915212.71
 3856724,956067,4,Rendimentos,Implementação de tecnologias sociais de acesso à água - 3ª Etapa (Parte 2),2026-10-09,2027-11-22,106.0,UN,1800328.62
 3373822,956071,1,Normal,Implementação de cisternas de placas de 16 mil litros,2024-05-22,2027-06-30,2704.0,UN,17885931.12
 3373828,956071,2,Normal,Equipe de Monitoramento e Avaliação do Projeto,2024-05-22,2027-06-30,1.0,UN,921719.55
