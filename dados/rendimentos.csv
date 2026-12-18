@@ -167,7 +167,7 @@ id,nr,numero,data,situacao,valor_solicitado,valor_aprovado
 19603,956071,1,2026-10-09,PT Ajustado e Aprovado,718281.94,718281.94
 20021,956076,1,2026-11-23,Aguardando Análise do Concedente,1469604.53,
 20249,956078,1,2026-12-09,PT Reprovado e Cancelado,552244.76,522244.76
-20349,956078,2,2026-12-14,PT Ajustado (aguardando aprovação do Concedente),552244.76,552244.76
+20349,956078,2,2026-12-14,PT Ajustado e Aprovado,552244.76,552244.76
 19565,956084,1,2026-10-06,PT Reprovado e Cancelado,662600.7,662600.7
 19609,956084,2,2026-10-09,PT Ajustado e Aprovado,662600.17,662600.17
 18544,956085,1,2026-06-11,PT Ajustado e Aprovado,2884129.49,2884129.49
