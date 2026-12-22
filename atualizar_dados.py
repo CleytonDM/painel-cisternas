@@ -1,7 +1,8 @@
 """Baixa os dados abertos do Transferegov (módulo Discricionárias) e gera a base
 do Painel Cisternas: um arquivo por bloco do painel (inclusive as metas do
 cronograma físico, os prazos e alterações, o histórico de situação, os empenhos
-e os rendimentos), só com os instrumentos do Programa Cisternas (MDS, ações 8948/11V1).
+e os rendimentos), só com os instrumentos do Programa Cisternas (MDS, ações 8948/11V1,
+e 210H quando o programa é de cisternas).
 
 Uso: python atualizar_dados.py [--sem-download]
 Saída: cisternas/dados/*.csv (+ historico_saldo.csv acumulado a cada carga)
@@ -28,6 +29,10 @@ DADOS = AQUI / "dados"
 
 ORGAO_MDS = "55000"
 ACOES_CISTERNAS = r"8948|11V1"
+# Em 2018 o MDS também financiou cisternas pela ação 210H (convênios 880614 e 880616). Ela não é exclusiva
+# do Programa Cisternas, então só entra quando o nome do programa é de cisternas ou captação de água.
+ACAO_COMPARTILHADA = "210H"
+NOME_CISTERNAS = r"cisterna|capta[çc][ãa]o de [áa]gua"
 
 # Detalhe (pagamentos, repasses, cronograma) só para instrumentos ainda em acompanhamento.
 SITUACOES_ENCERRADAS = {
@@ -484,9 +489,11 @@ def main():
     carga = ler("data_carga_siconv").iloc[0, 0]
     data_carga = pd.to_datetime(carga, dayfirst=True).strftime("%Y-%m-%d")
 
-    prog = ler("siconv_programa", ["COD_ORGAO_SUP_PROGRAMA", "ID_PROGRAMA", "ACAO_ORCAMENTARIA"])
+    prog = ler("siconv_programa", ["COD_ORGAO_SUP_PROGRAMA", "ID_PROGRAMA", "NOME_PROGRAMA", "ACAO_ORCAMENTARIA"])
     prog = prog[(prog.COD_ORGAO_SUP_PROGRAMA == ORGAO_MDS)
-                & prog.ACAO_ORCAMENTARIA.str.contains(ACOES_CISTERNAS, na=False)]
+                & (prog.ACAO_ORCAMENTARIA.str.contains(ACOES_CISTERNAS, na=False)
+                   | (prog.ACAO_ORCAMENTARIA.str.startswith(ACAO_COMPARTILHADA, na=False)
+                      & prog.NOME_PROGRAMA.str.contains(NOME_CISTERNAS, case=False, na=False)))]
     ids_prog = set(prog.ID_PROGRAMA)
     pp = ler("siconv_programa_proposta", filtro=lambda b: b[b.ID_PROGRAMA.isin(ids_prog)])
     ids_prop = set(pp.ID_PROPOSTA)

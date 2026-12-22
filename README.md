@@ -1,6 +1,6 @@
 # Painel Programa Cisternas
 
-Painel por convênio e termo do Programa Cisternas (MDS, ações orçamentárias 8948 e 11V1). Mostra execução física e financeira, saldo em conta e alertas de cada instrumento.
+Painel por convênio e termo do Programa Cisternas (MDS, ações orçamentárias 8948 e 11V1, e 210H quando o programa é de cisternas). Mostra execução física e financeira, saldo em conta e alertas de cada instrumento.
 
 **Painel publicado:** https://cleytondm.github.io/painel-cisternas/
 
