@@ -191,6 +191,11 @@ id,nr,meta,uf,tecnologia,modelo,modelo_nome,quantidade,valor,etapas,qtd_meta,som
 2322422-PE-Cisterna de 16 mil litros-,862649,1,PE,Cisterna de 16 mil litros,,,3905.0,13507512.15,1,4012.0,4012.0,,Implementação de Cisternas de 16 Mil litros
 2322422-PE-Cisterna escolar-,862649,1,PE,Cisterna escolar,,,107.0,1566668.32,2,4012.0,4012.0,,Implementação de Cisternas Escolares | Implementação de Cisternas Escolares (aditivo)
 2510346-PE-Cisterna de 16 mil litros-1,862649,3,PE,Cisterna de 16 mil litros,1,Cisterna 16 mil L,690.0,2386730.7,1,690.0,690.0,,
+2515523-BA-Cisterna de 16 mil litros-1,880616,1,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1381.0,4931219.56,1,1381.0,1381.0,,
+2697305-BA-Cisterna escolar-6,880616,2,BA,Cisterna escolar,6,Cisterna Escolar 52 mil L,969.0,30335912.96,2,969.0,969.0,,
+3109324-BA-Cisterna de 16 mil litros-1,880616,3,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1.0,467795.25,1,1.0,1.0,,
+3255323-BA-Cisterna de 16 mil litros-1,880616,4,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1455.0,9008412.22,1,1455.0,1455.0,,
+3830387-BA-Cisterna de 16 mil litros-1,880616,5,BA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1045.0,6469172.68,1,1045.0,1045.0,,
 2698587-MA-Cisterna de 16 mil litros-1,895504,1,MA,Cisterna de 16 mil litros,1,Cisterna 16 mil L,2392.0,10525087.04,1,1.0,3570.0,global,
 2698587-RN-Cisterna de 16 mil litros-1,895504,1,RN,Cisterna de 16 mil litros,1,Cisterna 16 mil L,1178.0,4998418.92,1,1.0,3570.0,global,
 2699393-MA-Microssistema de abastecimento-15,895504,2,MA,Microssistema de abastecimento,15,Microssist Comunitário (man. subterrâneo),174.0,1992221.7,1,174.0,174.0,,
